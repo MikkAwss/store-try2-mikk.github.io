@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказ сайта | mikkawssstore</title>
+<meta name="description" content="Демонстрационная форма заказа сайта.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;family=Unbounded:wght@500;600&amp;display=swap">
+<style>
+body{margin:0;background:#0A0F1C}
+::placeholder{color:#A9B6D0;opacity:1}
+a{color:#8DB8FF}a:hover{color:#C4DAFF}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #8DB8FF;outline-offset:2px}
+</style>
+<style>
+@view-transition { navigation: auto; }
+@keyframes leave { to { opacity: 0; transform: translateY(-16px); } }
+@keyframes enter { from { opacity: 0; transform: translateY(32px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+::view-transition-old(root) { animation: leave .28s ease-in both; }
+::view-transition-new(root) { animation: enter .5s .12s cubic-bezier(.2,.7,.2,1) both; }
+html { scroll-behavior: smooth; }
+a, button { transition: transform .2s ease, filter .2s ease, color .2s ease, border-color .2s ease; }
+a[style*="border-radius"]:hover, button:hover { transform: translateY(-2px); filter: brightness(1.15); }
+main h1, main h1 + p, #top > div, #top > svg, main form { animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards; }
+main h1 + p { animation-delay: .08s; }
+#top > svg, main form { animation-delay: .15s; }
+main h1 + p + div > div { animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: .18s; }
+main h1 + p + div > div:nth-child(2) { animation-delay: .3s; }
+main h1 + p + div > div:nth-child(3) { animation-delay: .42s; }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<div style="background: #0A0F1C; color: #EEF3FF; font-family: Onest, system-ui, sans-serif; font-size: 17px; line-height: 1.55; min-height: 100vh; overflow-x: clip">
+<header style="max-width: 1200px; margin: 0 auto; padding: 16px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px">
+<a href="index.html" style="font-family: Unbounded, sans-serif; font-weight: 600; font-size: 18px; color: #EEF3FF; text-decoration: none; padding: 10px 0">mikkawssstore</a>
+<a href="index.html" style="padding: 10px 0; font-size: 16px">Вернуться на главную</a>
+</header>
+<main style="max-width: 1200px; margin: 0 auto; padding: clamp(24px, 4vw, 56px) 20px clamp(48px, 7vw, 88px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 36px 64px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 600; font-size: clamp(28px, 3.6vw, 42px); line-height: 1.15">Заказать сайт</h1>
+<p style="margin: 0; font-size: 19px; color: #C3CEE6; max-width: 32em">Расскажите, какой сайт нужен. Обязательны только имя, способ связи и описание.</p>
+<p style="margin: 0; background: #14245A; border-radius: 12px; padding: 16px 20px; max-width: 32em">Это демонстрационная форма. Заказы пока не принимаем: то, что вы введёте, никуда не отправится и не сохранится.</p>
+</div>
+<form id="order" method="dialog" novalidate style="background: #111A2E; border-radius: 16px; padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 18px; min-width: 0">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-name" style="font-weight: 500">Имя</label><input id="f-name" name="name" type="text" autocomplete="off" style="font: inherit; color: #EEF3FF; background: #0A0F1C; border: 1px solid #5B70A0; border-radius: 10px; padding: 11px 14px; width: 100%; box-sizing: border-box"></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-company" style="font-weight: 500">Компания, если есть</label><input id="f-company" name="company" type="text" autocomplete="off" style="font: inherit; color: #EEF3FF; background: #0A0F1C; border: 1px solid #5B70A0; border-radius: 10px; padding: 11px 14px; width: 100%; box-sizing: border-box"></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-contact" style="font-weight: 500">Telegram или email</label><input id="f-contact" name="contact" type="text" autocomplete="off" style="font: inherit; color: #EEF3FF; background: #0A0F1C; border: 1px solid #5B70A0; border-radius: 10px; padding: 11px 14px; width: 100%; box-sizing: border-box"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-type" style="font-weight: 500">Тип сайта</label><select id="f-type" name="type" style="font: inherit; color: #EEF3FF; background: #0A0F1C; border: 1px solid #5B70A0; border-radius: 10px; padding: 12px 14px; width: 100%; box-sizing: border-box"><option>Одностраничный</option><option>Сайт компании</option><option>Интернет-магазин</option><option>Пока не знаю</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-budget" style="font-weight: 500">Бюджет</label><select id="f-budget" name="budget" style="font: inherit; color: #EEF3FF; background: #0A0F1C; border: 1px solid #5B70A0; border-radius: 10px; padding: 12px 14px; width: 100%; box-sizing: border-box"><option>Пока не знаю</option><option>200–300 BYN</option><option>300–600 BYN</option><option>Больше 600 BYN</option></select></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-about" style="font-weight: 500">Описание</label><textarea id="f-about" name="about" rows="5" placeholder="Чем занимается компания и что должно быть на сайте" style="font: inherit; color: #EEF3FF; background: #0A0F1C; border: 1px solid #5B70A0; border-radius: 10px; padding: 11px 14px; width: 100%; box-sizing: border-box; resize: vertical"></textarea></div>
+<button type="submit" style="font: inherit; font-weight: 600; color: #FFFFFF; background: #2563EB; border: 0; border-radius: 10px; padding: 14px 24px; cursor: pointer; align-self: flex-start">Проверить форму</button>
+<p id="status" role="status" style="margin: 0"></p>
+</form>
+</main>
+</div>
+<script>
+document.getElementById('order').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.currentTarget, status = document.getElementById('status');
+  var need = [['name', 'имя'], ['contact', 'Telegram или email'], ['about', 'описание']];
+  var missing = need.filter(function (n) { return !form.elements.namedItem(n[0]).value.trim(); });
+  if (missing.length) {
+    form.elements.namedItem(missing[0][0]).focus();
+    status.style.color = '#FFB4B4';
+    status.textContent = 'Заполните: ' + missing.map(function (n) { return n[1]; }).join(', ') + '.';
+  } else {
+    status.style.color = '#A9D0FF';
+    status.textContent = 'Всё заполнено верно. Это демонстрация, поэтому заявка никуда не отправлена.';
+  }
+});
+</script>
+</body>
+</html>

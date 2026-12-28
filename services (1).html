@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Услуги и цены | mikkawssstore</title>
+<meta name="description" content="Услуги и ориентировочные цены. Демонстрационный сайт.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&amp;family=Unbounded:wght@500;600&amp;display=swap">
+<style>
+body{margin:0;background:#0A0F1C}
+a{color:#8DB8FF}a:hover{color:#C4DAFF}
+a:focus-visible{outline:3px solid #8DB8FF;outline-offset:3px}
+</style>
+<style>
+@view-transition { navigation: auto; }
+@keyframes leave { to { opacity: 0; transform: translateY(-16px); } }
+@keyframes enter { from { opacity: 0; transform: translateY(32px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+::view-transition-old(root) { animation: leave .28s ease-in both; }
+::view-transition-new(root) { animation: enter .5s .12s cubic-bezier(.2,.7,.2,1) both; }
+html { scroll-behavior: smooth; }
+a, button { transition: transform .2s ease, filter .2s ease, color .2s ease, border-color .2s ease; }
+a[style*="border-radius"]:hover, button:hover { transform: translateY(-2px); filter: brightness(1.15); }
+main h1, main h1 + p, #top > div, #top > svg, main form { animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards; }
+main h1 + p { animation-delay: .08s; }
+#top > svg, main form { animation-delay: .15s; }
+main h1 + p + div > div { animation: rise .6s cubic-bezier(.2,.7,.2,1) backwards; animation-delay: .18s; }
+main h1 + p + div > div:nth-child(2) { animation-delay: .3s; }
+main h1 + p + div > div:nth-child(3) { animation-delay: .42s; }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<div style="background: #0A0F1C; color: #EEF3FF; font-family: Onest, system-ui, sans-serif; font-size: 17px; line-height: 1.55; min-height: 100vh; overflow-x: clip">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 16px 20px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px">
+<a href="index.html" style="font-family: Unbounded, sans-serif; font-weight: 600; font-size: 18px; color: #EEF3FF; text-decoration: none; padding: 10px 0">mikkawssstore</a>
+<a href="index.html" style="padding: 10px 0; font-size: 16px">Вернуться на главную</a>
+</header>
+<main style="background: #111A2E">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 7vw, 88px) 20px; box-sizing: border-box">
+<h1 style="margin: 0 0 12px; font-family: Unbounded, sans-serif; font-weight: 600; font-size: clamp(24px, 3vw, 34px); line-height: 1.2">Услуги и цены</h1>
+<p style="margin: 0 0 32px; color: #C3CEE6; max-width: 40em">Цены ориентировочные. Сейчас это демонстрационный сайт, заказы пока не принимаем.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px 40px">
+<div style="border-top: 2px solid #3B82F6; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 21px; font-weight: 600">Одностраничный сайт</h3>
+<p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 28px; color: #8DB8FF">от 200 BYN</p>
+<p style="margin: 0; color: #C3CEE6">Одна длинная страница об одной услуге или товаре. Рассказывает главное и ведёт к заявке.</p>
+<a href="order.html" aria-label="Заказать сейчас одностраничный сайт" style="background: #2563EB; border: 1px solid #2563EB; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; text-align: center; padding: 13px 22px; border-radius: 10px; align-self: flex-start; margin-top: auto">Заказать сейчас</a>
+</div>
+<div style="border-top: 2px solid #3B82F6; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 21px; font-weight: 600">Сайт компании</h3>
+<p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 28px; color: #8DB8FF">от 300 BYN</p>
+<p style="margin: 0; color: #C3CEE6">Несколько страниц: о компании, услуги, контакты и форма для вопросов.</p>
+<a href="order.html" aria-label="Заказать сейчас сайт компании" style="border: 1px solid #4A5F8C; color: #EEF3FF; text-decoration: none; font-weight: 600; font-size: 17px; text-align: center; padding: 13px 22px; border-radius: 10px; align-self: flex-start; margin-top: auto">Заказать сейчас</a>
+</div>
+<div style="border-top: 2px solid #3B82F6; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 21px; font-weight: 600">Интернет-магазин</h3>
+<p style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 500; font-size: 28px; color: #8DB8FF">по запросу</p>
+<p style="margin: 0; color: #C3CEE6">Каталог, корзина и оплата. Цена зависит от числа товаров и способов оплаты.</p>
+<a href="order.html" aria-label="Узнать цену интернет-магазина" style="border: 1px solid #4A5F8C; color: #EEF3FF; text-decoration: none; font-weight: 600; font-size: 17px; text-align: center; padding: 13px 22px; border-radius: 10px; align-self: flex-start; margin-top: auto">Узнать цену</a>
+</div>
+</div>
+</div>
+</main>
+
+</div>
+</body>
+</html>
